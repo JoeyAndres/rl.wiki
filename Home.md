@@ -9,7 +9,7 @@
   * Dyna-Q
   * Dyna-Q with Prioritised Sweeping
   * Dyna-Q with Eligibility Traces
-* Continuous
+* Continuous:
   * Sarsa
   * Q-learning
   * Sarsa with Eligibility Traces
